@@ -1,0 +1,18 @@
+..............................................................x......... [ 67%]
+..x................................                                      [100%]
+105 passed, 2 xfailed in 1.58s
+  [ok] UGV YAML values == ugv_route.DEFAULTS values
+  [ok] every UGV YAML parameter is declared
+
+PASS: 0 problem(s)
+36/36 planted bugs caught
+TRACK horizontal distance: mean 0.18 m, max 1.46 m, 569/569 ticks within 2 m
+final horizontal landing distance UAV-UGV: 0.97 m (pass band 0.7-1.5 m)
+state transitions:
+  0.000 s: None -> TAKEOFF
+  2.600 s: TAKEOFF -> TRACK
+  31.000 s: TRACK -> HOLD
+  31.500 s: HOLD -> TRACK
+  60.000 s: TRACK -> ASSIST
+  66.000 s: ASSIST -> LAND
+  67.100 s: LAND -> DONE

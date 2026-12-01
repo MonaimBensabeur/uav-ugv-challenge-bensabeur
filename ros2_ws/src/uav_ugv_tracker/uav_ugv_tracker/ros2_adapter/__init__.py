@@ -1,0 +1,1 @@
+"""ROS 2 adapter. PREPARED - NOT ROS/PX4 VALIDATED."""

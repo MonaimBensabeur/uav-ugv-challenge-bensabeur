@@ -1,0 +1,25 @@
+[INFO] [launch]: All log files can be found below /home/bdelmounaimensabeu/.ros/log/2026-11-30-17-02-38-690522-ABDELMOUNAIM-LNV-PF3NE18L-55654
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ugv_sim-1]: process started with pid [55658]
+[INFO] [tracker_node-2]: process started with pid [55660]
+[ugv_sim-1] [INFO] [1796047359.513597848] [ugv_sim]: route 30.0 m, goal reached at t=50.0 s, dropouts [(32.0, 34.0), (44.0, 45.5)], publishing on /ugv/pose
+[tracker_node-2] [INFO] [1796047359.694064570] [uav_ugv_tracker]: topics: {'ugv_pose_topic': '/ugv/pose', 'local_position_topic': '/fmu/out/vehicle_local_position', 'vehicle_status_topic': '/fmu/out/vehicle_status_v1', 'land_detected_topic': '/fmu/out/vehicle_land_detected'}
+[tracker_node-2] [INFO] [1796047359.798850952] [uav_ugv_tracker]: state 1796047359.798 s: None -> SEARCH
+[tracker_node-2] [INFO] [1796047363.732539942] [uav_ugv_tracker]: state 1796047363.398 s: SEARCH -> TAKEOFF
+[tracker_node-2] [INFO] [1796047364.399147489] [uav_ugv_tracker]: command 176 p1=1.0 p2=6.0
+[tracker_node-2] [INFO] [1796047364.399953940] [uav_ugv_tracker]: command 400 p1=1.0 p2=0.0
+[tracker_node-2] [INFO] [1796047372.598928495] [uav_ugv_tracker]: state 1796047372.598 s: TAKEOFF -> TRACK
+[tracker_node-2] [INFO] [1796047392.398617633] [uav_ugv_tracker]: state 1796047392.398 s: TRACK -> HOLD
+[tracker_node-2] [INFO] [1796047393.499426045] [uav_ugv_tracker]: state 1796047393.498 s: HOLD -> TRACK
+[tracker_node-2] [INFO] [1796047404.799201323] [uav_ugv_tracker]: state 1796047404.798 s: TRACK -> HOLD
+[tracker_node-2] [INFO] [1796047405.001711115] [uav_ugv_tracker]: state 1796047404.998 s: HOLD -> TRACK
+[ugv_sim-1] [INFO] [1796047409.481011614] [ugv_sim]: t=50.0 s: UGV at goal (2.0, 11.0), stopped
+[tracker_node-2] [INFO] [1796047416.199071424] [uav_ugv_tracker]: state 1796047416.198 s: TRACK -> ASSIST
+[tracker_node-2] [INFO] [1796047422.499773610] [uav_ugv_tracker]: state 1796047422.499 s: ASSIST -> LAND
+[tracker_node-2] [INFO] [1796047424.599272461] [uav_ugv_tracker]: command 21 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047426.099137315] [uav_ugv_tracker]: command 21 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047427.198745390] [uav_ugv_tracker]: command 21 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047428.199299786] [uav_ugv_tracker]: command 21 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047429.199867073] [uav_ugv_tracker]: command 21 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047429.399363917] [uav_ugv_tracker]: command 400 p1=0.0 p2=0.0
+[tracker_node-2] [INFO] [1796047429.498699041] [uav_ugv_tracker]: state 1796047429.498 s: LAND -> DONE

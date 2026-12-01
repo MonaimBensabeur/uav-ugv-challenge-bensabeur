@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>uav_ugv_tracker</name>
+  <version>0.1.0</version>
+  <description>UAV tracker for the UAV-UGV tracking challenge: mission state machine and PX4 offboard ROS 2 adapter.</description>
+  <maintainer email="abdulmonaimb@gmail.com">Abdelmounaim Bensabeur</maintainer>
+  <license>Proprietary</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <!-- px4_msgs must match the PX4 firmware: branch release/1.16 for PX4 v1.16. -->
+  <exec_depend>px4_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

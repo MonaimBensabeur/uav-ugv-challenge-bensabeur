@@ -1,0 +1,14 @@
+# Stand-in UGV scenario (same defaults as sim/ugv_route.py DEFAULTS).
+# Change the route or dropouts here, or on the command line, e.g.
+#   ros2 run uav_ugv_tracker ugv_sim --ros-args -p dropouts:="[30.0, 3.0]"
+ugv_sim:
+  ros__parameters:
+    waypoints: [2.0, 1.0, 12.0, 1.0, 12.0, 11.0, 2.0, 11.0]   # x, y pairs, ENU m, PX4 local origin
+    speed: 1.0            # m/s
+    start_delay: 20.0     # s parked at the first waypoint
+    noise_std: 0.2        # m per axis
+    dropouts: [32.0, 2.0, 44.0, 1.5]   # start, duration pairs, s since node start
+    pose_delay: 0.0       # s
+    rate_hz: 10.0
+    frame_id: map
+    seed: 0

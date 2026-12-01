@@ -1,0 +1,13 @@
+[INFO] [launch]: All log files can be found below /home/bdelmounaimensabeu/.ros/log/2026-11-30-16-54-09-109631-ABDELMOUNAIM-LNV-PF3NE18L-53452
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ugv_sim-1]: process started with pid [53454]
+[INFO] [tracker_node-2]: process started with pid [53456]
+[ugv_sim-1] [INFO] [1796046849.900827642] [ugv_sim]: route 30.0 m, goal reached at t=50.0 s, dropouts [(32.0, 34.0), (44.0, 45.5)], publishing on /ugv/pose
+[tracker_node-2] [INFO] [1796046849.961072331] [uav_ugv_tracker]: topics: {'ugv_pose_topic': '/ugv/pose', 'local_position_topic': '/fmu/out/vehicle_local_position', 'vehicle_status_topic': '/fmu/out/vehicle_status_v1', 'land_detected_topic': '/fmu/out/vehicle_land_detected'}
+[tracker_node-2] [INFO] [1796046850.064598912] [uav_ugv_tracker]: state 1796046850.064 s: None -> SEARCH
+[tracker_node-2] [INFO] [1796046850.365653810] [uav_ugv_tracker]: state 1796046850.364 s: SEARCH -> TAKEOFF
+[tracker_node-2] [INFO] [1796046851.365112923] [uav_ugv_tracker]: command 176 p1=1.0 p2=6.0
+[tracker_node-2] [INFO] [1796046851.365747896] [uav_ugv_tracker]: command 400 p1=1.0 p2=0.0
+[tracker_node-2] [INFO] [1796046859.564628226] [uav_ugv_tracker]: state 1796046859.564 s: TAKEOFF -> TRACK
+[tracker_node-2] [INFO] [1796046880.364906699] [uav_ugv_tracker]: state 1796046880.364 s: TRACK -> ABORTED
+[ugv_sim-1] [INFO] [1796046899.879600203] [ugv_sim]: t=50.0 s: UGV at goal (2.0, 11.0), stopped

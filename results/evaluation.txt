@@ -1,0 +1,14 @@
+rows: 817 (TRACK rows with distance: 420)
+tracking error during TRACK: mean 0.89 m, max 2.77 m
+acquisition time: 13.30 s
+dropout recoveries: ['0.00 s', '0.00 s'], unrecovered: 0
+final state: DONE, final distance: 1.42 m
+
+[PASS] mean tracking error <= 2.0 m
+[PASS] acquired (within 2.0 m in TRACK)
+[PASS] every dropout recovered within 5 s
+[PASS] ASSIST reached
+[PASS] ends DONE (landed, disarmed)
+[PASS] final distance <= 1.5 m
+
+OVERALL: PASS (project scorer, not the official harness)

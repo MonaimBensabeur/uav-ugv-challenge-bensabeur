@@ -1,0 +1,40 @@
+Starting >>> px4_msgs
+Starting >>> microxrcedds_agent
+--- stderr: microxrcedds_agent
+Cloning into 'microxrcedds_client'...
+HEAD is now at 0c6743f Release v2.4.2
+Cloning into 'microcdr'...
+HEAD is now at 3d1b177 Release v2.0.1
+gmake[8]: Warning: File 'temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1' has modification time 0.26 s in the future
+gmake[8]: warning:  Clock skew detected.  Your build may be incomplete.
+CMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+  The package name passed to `find_package_handle_standard_args` (tinyxml2)
+  does not match the name of the calling package (TinyXML2).  This can lead
+  to problems in calling code that expects `find_package` result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)
+  /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)
+  CMakeLists.txt:153 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+---
+[Processing: microxrcedds_agent, px4_msgs]
+[Processing: microxrcedds_agent, px4_msgs]
+[Processing: microxrcedds_agent, px4_msgs]
+Finished <<< microxrcedds_agent [1min 36s]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+[Processing: px4_msgs]
+Finished <<< px4_msgs [5min 48s]
+Starting >>> uav_ugv_tracker
+Finished <<< uav_ugv_tracker [0.98s]
+
+Summary: 3 packages finished [5min 49s]
+  1 package had stderr output: microxrcedds_agent
+EXIT=0

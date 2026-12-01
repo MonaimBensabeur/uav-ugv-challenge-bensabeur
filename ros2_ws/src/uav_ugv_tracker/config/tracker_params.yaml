@@ -1,0 +1,20 @@
+# Tracker defaults; same names as mission_fsm.Params and the launch arguments.
+# Use: ros2 run uav_ugv_tracker tracker_node --ros-args --params-file <this file>
+uav_ugv_tracker:
+  ros__parameters:
+    track_alt: 5.0
+    track_tolerance: 2.0
+    stale_timeout: 1.0
+    rate_hz: 10.0
+    stop_speed: 0.1
+    stop_confirm: 2.0
+    assist_alt: 2.0
+    assist_time: 5.0
+    land_distance: 1.0
+    land_max_dist: 1.5
+    csv_path: tracker_log.csv
+    ugv_pose_topic: /ugv/pose
+    local_position_topic: /fmu/out/vehicle_local_position
+    vehicle_status_topic: /fmu/out/vehicle_status_v1
+    land_detected_topic: /fmu/out/vehicle_land_detected
+    use_sim_time: false
